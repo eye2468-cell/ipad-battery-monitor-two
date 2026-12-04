@@ -21,7 +21,7 @@
   "carts": [
     { "prefix": "STU1", "label": "1、2 年級車", "kind": "student" },
     { "prefix": "STU31", "label": "3 年級忠班", "kind": "student" },
-    { "prefix": "STU32", "label": "3 年級孝班, "kind": "student" },
+    { "prefix": "STU32", "label": "3 年級孝班", "kind": "student" },
     { "prefix": "STU41", "label": "4 年級忠班", "kind": "student" },
     { "prefix": "STU42", "label": "4 年級孝班", "kind": "student" },
     { "prefix": "STU51", "label": "5 年級忠班", "kind": "student" },
